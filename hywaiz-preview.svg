@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" font-family="Arial, sans-serif">
+<title>HYWAIZ — Roadside assistance concept preview</title>
+<defs>
+<linearGradient id="bg" x2="1" y2="0.4"><stop stop-color="#101214"/><stop offset="1" stop-color="#25272a"/></linearGradient>
+<pattern id="roads" width="140" height="94" patternUnits="userSpaceOnUse" patternTransform="rotate(-22)"><rect width="140" height="94" fill="#25272a"/><path d="M0 0H140V94H0Z M50 0V94 M50 50H140" stroke="#333639" stroke-width="5" fill="none"/></pattern>
+<clipPath id="edge"><rect width="960" height="360" rx="20"/></clipPath>
+<linearGradient id="fade"><stop stop-color="#141619"/><stop offset="1" stop-color="#141619" stop-opacity="0"/></linearGradient>
+</defs>
+<g clip-path="url(#edge)">
+<rect width="960" height="360" fill="url(#bg)"/>
+<rect x="390" width="570" height="360" fill="url(#roads)"/>
+<path d="M500 0L656 360M416 315L960 96M792 0L960 318" fill="none" stroke="#414447" stroke-width="11"/>
+<rect x="390" width="160" height="360" fill="url(#fade)"/>
+<path d="M585 258L703 210L670 128L818 68" fill="none" stroke="#ffcc2d" stroke-width="7" stroke-linejoin="round"/>
+<circle cx="585" cy="258" r="28" fill="#ffce24" opacity=".2"/><circle cx="585" cy="258" r="12" fill="#ffce24" stroke="#18191c" stroke-width="4"/>
+<circle cx="818" cy="68" r="15" fill="#fff" stroke="#111" stroke-width="5"/>
+<g transform="translate(688 173) rotate(-22)"><rect x="-18" y="-29" width="36" height="58" rx="11" fill="#ffca20" stroke="#191919" stroke-width="3"/><path fill="#27282b" d="M-12-14H12L9-4H-9ZM-9 12H9L12 19H-12Z"/></g>
+<rect x="725" y="237" width="196" height="76" rx="15" fill="#111317" stroke="#555659"/>
+<text x="745" y="266" font-size="16" fill="#c5c6c9">Service partner</text><text x="745" y="294" font-weight="bold" font-size="21" fill="#ffce25">On the way</text>
+<text x="44" y="59" fill="#ffce25" font-size="18" font-weight="bold" letter-spacing="3">HYWAIZ</text>
+<g fill="white" font-size="52" font-weight="bold" letter-spacing="-2"><text x="42" y="142">Roadside</text><text x="42" y="196">assistance</text></g>
+<text x="44" y="242" fill="#d9dadc" font-size="21">Share your location and track</text><text x="44" y="269" fill="#d9dadc" font-size="21">your service partner on the map.</text>
+<text x="44" y="326" fill="#ffcc30" font-size="15" letter-spacing="2">CONCEPT PREVIEW</text>
+</g></svg>

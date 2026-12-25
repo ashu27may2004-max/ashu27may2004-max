@@ -1,6 +1,10 @@
 <img src="banner.png" width="100%" alt="Ashutosh • Full-stack developer and electronics enthusiast">
 
-I build web apps and work on electronics. Lately, I’ve been working on **HYWAIZ**, a roadside assistance demo that lets drivers share their location and track help on a map.
+I build web apps and work on electronics. My latest project is **HYWAIZ**, a roadside assistance demo.
+
+## HYWAIZ
+
+<img src="hywaiz-preview.svg" width="100%" alt="HYWAIZ concept preview showing a service partner on the way to a driver">
 
 <details>
 <summary><b>Inside HYWAIZ</b></summary>
