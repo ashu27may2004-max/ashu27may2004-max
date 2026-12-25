@@ -1,16 +1,29 @@
-## Hi there 👋
+<img src="banner.png" width="100%" alt="Ashutosh • Full-stack developer and electronics enthusiast">
 
-<!--
-**ashu27may2004-max/ashu27may2004-max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build web apps and work on electronics. Lately, I’ve been working on **HYWAIZ**, a roadside assistance demo that lets drivers share their location and track help on a map.
 
-Here are some ideas to get you started:
+<details>
+<summary><b>Inside HYWAIZ</b></summary>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+A driver can send a photo of the problem so the service partner knows what tools to bring. The operations team can follow the request, switch partners and reply to support tickets.
+
+The demo stores data in JSON. I’ve also defined a PostgreSQL schema with Prisma. The source code is private.
+
+</details>
+
+## Tech stack
+
+<p><img src="stack/typescript.svg" width="164" alt="TypeScript"> <img src="stack/nextdotjs.svg" width="164" alt="Next.js 14"> <img src="stack/react.svg" width="164" alt="React"> <img src="stack/tailwindcss.svg" width="164" alt="Tailwind CSS"><br>
+<img src="stack/nodedotjs.svg" width="164" alt="Node.js"> <img src="stack/zod.svg" width="164" alt="Zod"> <img src="stack/prisma.svg" width="164" alt="Prisma"> <img src="stack/postgresql.svg" width="164" alt="PostgreSQL"><br>
+<img src="stack/leaflet.svg" width="164" alt="Leaflet"> <img src="stack/threedotjs.svg" width="164" alt="Three.js"> <img src="stack/lucide.svg" width="164" alt="Lucide"> <img src="stack/postcss.svg" width="164" alt="PostCSS"><br>
+<img src="stack/autoprefixer.svg" width="164" alt="Autoprefixer"> <img src="stack/eslint.svg" width="164" alt="ESLint"> <img src="stack/git.svg" width="164" alt="Git"> <img src="stack/github.svg" width="164" alt="GitHub"> </p>
+
+<details>
+<summary>More libraries I use</summary>
+
+- **Maps** · React Leaflet
+- **Animation and 3D** · Framer Motion, React Three Fiber and Drei
+- **Authentication** · jose
+- **Typography** · Inter and Space Grotesk
+
+</details>
