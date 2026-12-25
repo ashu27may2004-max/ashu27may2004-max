@@ -4,7 +4,9 @@ I build web apps and work on electronics. My latest project is **HYWAIZ**, a roa
 
 ## HYWAIZ
 
-<img src="hywaiz-preview.svg" width="100%" alt="HYWAIZ concept preview showing a service partner on the way to a driver">
+<a href="https://github.com/ashu27may2004-max/HYWAIZ-Showcase"><img src="hywaiz-preview.svg" width="100%" alt="HYWAIZ concept preview showing a service partner on the way to a driver"></a>
+
+[View the HYWAIZ showcase →](https://github.com/ashu27may2004-max/HYWAIZ-Showcase)
 
 <details>
 <summary><b>Inside HYWAIZ</b></summary>
