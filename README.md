@@ -6,7 +6,7 @@ I build web apps and work on electronics. My projects include **WattWise**, a ho
 
 <img src="WattWise/preview.svg" width="100%" alt="WattWise home electricity analyzer with a glass LED bulb">
 
-[Browse the source code](https://github.com/ashu27may2004-max/ashu27may2004-max/tree/main/WattWise)
+[Browse the source code](https://github.com/ashu27may2004-max/WattWise)
 
 Change an appliance’s daily run time to see how it affects the monthly bill. Compare costs against a budget and download daily, weekly or monthly PDF reports. Choose **Login → Login as guest** to try it without an account.
 
