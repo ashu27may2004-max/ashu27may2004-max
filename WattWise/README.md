@@ -1,8 +1,6 @@
 # WattWise
 
-[![WattWise home energy analyzer](preview.svg)](https://wattwise-home-ash27.roomycurio256.chatgpt.site/?view=home)
-
-[Open the live demo](https://wattwise-home-ash27.roomycurio256.chatgpt.site/?view=home)
+![WattWise home energy analyzer](preview.svg)
 
 A browser-based home electricity analyzer for estimating costs, comparing appliance schedules and downloading reports.
 

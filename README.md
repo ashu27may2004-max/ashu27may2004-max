@@ -4,9 +4,9 @@ I build web apps and work on electronics. My projects include **WattWise**, a ho
 
 ## WattWise
 
-<a href="https://wattwise-home-ash27.roomycurio256.chatgpt.site/?view=home"><img src="WattWise/preview.svg" width="100%" alt="WattWise home electricity analyzer with a glass LED bulb"></a>
+<img src="WattWise/preview.svg" width="100%" alt="WattWise home electricity analyzer with a glass LED bulb">
 
-[Try the live demo](https://wattwise-home-ash27.roomycurio256.chatgpt.site/?view=home) · [Browse the source code](https://github.com/ashu27may2004-max/ashu27may2004-max/tree/main/WattWise)
+[Browse the source code](https://github.com/ashu27may2004-max/ashu27may2004-max/tree/main/WattWise)
 
 Change an appliance’s daily run time to see how it affects the monthly bill. Compare costs against a budget and download daily, weekly or monthly PDF reports. Choose **Login → Login as guest** to try it without an account.
 
