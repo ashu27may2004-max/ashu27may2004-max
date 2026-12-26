@@ -4,7 +4,7 @@ I build web apps and work on electronics. My projects include **WattWise**, a ho
 
 ## WattWise
 
-<img src="WattWise/preview.svg" width="100%" alt="WattWise home electricity analyzer with a glass LED bulb">
+<img src="wattwise-preview.svg" width="100%" alt="WattWise home electricity analyzer with a glass LED bulb">
 
 [Browse the source code](https://github.com/ashu27may2004-max/WattWise)
 
