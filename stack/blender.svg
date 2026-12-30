@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="164" height="52" viewBox="0 0 164 52"><title>Blender</title><defs>
+ <linearGradient id="panel0" x2=".25" y2="1"><stop stop-color="#373a40"/><stop offset=".5" stop-color="#22252b"/><stop offset="1" stop-color="#15171c"/></linearGradient>
+ <linearGradient id="rim0" x2=".4" y2="1"><stop stop-color="#77797b"/><stop offset=".55" stop-color="#40434a"/><stop offset="1" stop-color="#303239"/></linearGradient>
+ <radialGradient id="glow0"><stop stop-color="#ffad66" stop-opacity=".15"/><stop offset="1" stop-color="#ffad66" stop-opacity="0"/></radialGradient></defs>
+ <rect x="1.5" y="2.5" width="161" height="47" rx="12" fill="url(#panel0)" stroke="url(#rim0)"/>
+ <ellipse cx="29" cy="26" rx="28" ry="23" fill="url(#glow0)"/>
+ <path d="M11 4H150" stroke="white" opacity=".1"/>
+ <rect x="13" y="13" width="26" height="26" rx="5" fill="#ffad66"/><g font-family="Arial,sans-serif" font-weight="700"><text x="26" y="30.5" text-anchor="middle" fill="#17181c" font-size="10">3D</text><text x="49" y="31.5" font-size="16" fill="white">Blender</text></g></svg>

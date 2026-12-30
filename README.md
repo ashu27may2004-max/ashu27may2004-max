@@ -31,16 +31,21 @@ The demo stores data in JSON. I’ve also defined a PostgreSQL schema with Prism
 <img src="stack/nodedotjs.svg" width="164" alt="Node.js"> <img src="stack/zod.svg" width="164" alt="Zod"> <img src="stack/prisma.svg" width="164" alt="Prisma"> <img src="stack/postgresql.svg" width="164" alt="PostgreSQL"><br>
 <img src="stack/leaflet.svg" width="164" alt="Leaflet"> <img src="stack/threedotjs.svg" width="164" alt="Three.js"> <img src="stack/lucide.svg" width="164" alt="Lucide"> <img src="stack/postcss.svg" width="164" alt="PostCSS"><br>
 <img src="stack/autoprefixer.svg" width="164" alt="Autoprefixer"> <img src="stack/eslint.svg" width="164" alt="ESLint"> <img src="stack/git.svg" width="164" alt="Git"> <img src="stack/github.svg" width="164" alt="GitHub"><br>
-<img src="stack/javascript.svg" width="164" alt="JavaScript"> <img src="stack/html5.svg" width="164" alt="HTML5"> <img src="stack/css3.svg" width="164" alt="CSS3"> <img src="stack/jspdf.svg" width="164" alt="jsPDF"></p>
+<img src="stack/javascript.svg" width="164" alt="JavaScript"> <img src="stack/html5.svg" width="164" alt="HTML5"> <img src="stack/css3.svg" width="164" alt="CSS3"> <img src="stack/jspdf.svg" width="164" alt="jsPDF"><br>
+<img src="stack/webgl.svg" width="164" alt="WebGL"> <img src="stack/blender.svg" width="164" alt="Blender"> <img src="stack/pwa.svg" width="164" alt="PWA"> <img src="stack/websocket.svg" width="164" alt="WebSocket"></p>
+
+- **WattWise** uses Three.js and WebGL for the interactive home, Blender for appliance artwork and a service worker for offline access. It reads compatible sensors through the Home Assistant WebSocket API.
+- **HYWAIZ** uses Next.js and TypeScript for the assistance workflow, React Leaflet for maps and React Three Fiber for 3D vehicles.
 
 <details>
-<summary>More libraries I use</summary>
+<summary>Libraries, browser APIs and integrations</summary>
 
 - **Maps** · React Leaflet
 - **Animation and 3D** · Framer Motion, React Three Fiber and Drei
 - **Authentication** · jose
 - **Typography** · Inter, Space Grotesk and Unbounded
-- **Browser APIs** · Web Storage, Fetch and WebSocket
+- **Browser APIs** · Canvas 2D, Web Storage, Fetch, WebSocket and Pointer Events
+- **Offline support** · Service workers, Cache API and Web App Manifest
 - **Device integrations** · Home Assistant and SmartThings for compatible sensors
 
 </details>
